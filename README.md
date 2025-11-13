@@ -64,7 +64,7 @@ array, but released it right after. These changes allowed threads to update diff
 types in parallel which made my program run much faster. 
 
 
-Analysis
+Analysis:
 My program generates statistics about police response times for different call types and
 neighborhoods and police districts. For each neighborhood and police district call type, it
 calculates the minimum, maximum, mean, median, quartiles, standard deviation, and outliers for
